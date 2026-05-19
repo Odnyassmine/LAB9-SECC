@@ -244,40 +244,18 @@ Ce laboratoire s’appuie sur :
 - recommandations de remédiation
 
 ---
+## 📷 Screenshots
 
-# 📸 Screenshots
-
-Ajoute ici tes captures d’écran :
-
-## 1. Drozer sur émulateur
-
-```markdown
+### 1. Drozer sur émulateur
 ![Drozer Emulator](./1.png)
-```
 
----
-
-## 2. Console Drozer
-
-```markdown
+### 2. Console Drozer
 ![Drozer Console](./2.png)
-```
 
----
-
-## 3. Analyse des composants
-
-```markdown
+### 3. Analyse des composants
 ![Components Analysis](./3.png)
-```
 
----
-
-## 4. Résultats finaux
-
-```markdown
+### 4. Résultats finaux
 ![Final Results](./4.png)
-```
-
 
 
